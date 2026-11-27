@@ -3,7 +3,7 @@
 Individual assignment. JavaScript and TypeScript (strict). The guide itself is Markdown.
 
 **Name:** Mehmet Mert Kaya  
-**Student Number:** 2024502147
+**Student Number:** 20204502147
 
 ## The twelve forms
 
