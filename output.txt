@@ -1,0 +1,8 @@
+
+> assignment4-destructuring-field-guide@0.0.0 all
+> node js/arrays.mjs && node js/objects.mjs && node js/params.mjs && node js/pitfalls.mjs && npx tsc --noEmit && echo 'All checks passed'
+
+1 2
+fast 30
+default 30
+All checks passed
